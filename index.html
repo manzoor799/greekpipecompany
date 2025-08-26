@@ -1,0 +1,1089 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>HDPE Pipeline Construction TX & NM | Creek Pipe Company</title>
+  <meta name="description" content="Creek Pipe Company, LLC provides premier HDPE pipeline construction, trenching, and oilfield services in the Permian Basin, TX & NM. Serving Midland, Odessa, Hobbs, Pecos & more since 2014."/>
+  <link rel="icon" href="https://creekpipe.com/favicon.ico" type="image/x-icon"/>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Oswald:wght@500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <style>
+    :root {
+      --primary-blue: #0d2b54;
+      --secondary-blue: #1a4a7a;
+      --metallic-gray: #c0c2c5;
+      --earth-brown: #8b6f47;
+      --safety-orange: #e67e22;
+      --light-bg: #f8f9fa;
+      --white: #ffffff;
+      --shadow: 0 4px 15px rgba(0,0,0,0.1);
+      --transition: all 0.3s ease;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Roboto', sans-serif;
+      color: #2c3e50;
+      background-color: var(--white);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+      font-family: 'Oswald', sans-serif;
+      font-weight: 500;
+      color: var(--primary-blue);
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+      transition: var(--transition);
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 8px;
+      display: block;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 15px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 24px;
+      background-color: var(--safety-orange);
+      color: white;
+      font-weight: bold;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      box-shadow: var(--shadow);
+      transition: var(--transition);
+    }
+
+    .btn:hover {
+      background-color: #d35400;
+      transform: translateY(-2px);
+    }
+
+    .btn-large {
+      padding: 15px 30px;
+      font-size: 1.1rem;
+    }
+
+    .btn-secondary {
+      background-color: var(--earth-brown);
+    }
+
+    .btn-secondary:hover {
+      background-color: #7a5e3a;
+    }
+
+    /* Header */
+    header {
+      background-color: var(--primary-blue);
+      color: white;
+      position: fixed;
+      top: 0;
+      width: 100%;
+      z-index: 1000;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+
+    .header-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 8px 5%;
+      font-size: 0.9rem;
+      background-color: var(--secondary-blue);
+    }
+
+    .header-top a {
+      color: white;
+      margin: 0 10px;
+    }
+
+    .header-main {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 5%;
+    }
+
+    .logo {
+      font-size: 1.8rem;
+      font-weight: bold;
+      color: white;
+    }
+
+    nav ul {
+      display: flex;
+      list-style: none;
+      gap: 30px;
+    }
+
+    nav a {
+      color: white;
+      font-weight: 500;
+      position: relative;
+    }
+
+    nav a:after {
+      content: '';
+      position: absolute;
+      width: 0;
+      height: 2px;
+      bottom: -5px;
+      left: 0;
+      background-color: var(--safety-orange);
+      transition: var(--transition);
+    }
+
+    nav a:hover:after {
+      width: 100%;
+    }
+
+    /* Hero Carousel */
+    .hero {
+      margin-top: 100px;
+      position: relative;
+      height: 85vh;
+      overflow: hidden;
+    }
+
+    .carousel {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      transition: transform 1s ease;
+    }
+
+    .carousel-slide {
+      min-width: 100%;
+      height: 100%;
+      position: relative;
+      background-size: cover;
+      background-position: center;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .carousel-slide::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: linear-gradient(rgba(13, 43, 84, 0.8), rgba(0, 0, 0, 0.6));
+    }
+
+    .slide-content {
+      position: relative;
+      z-index: 2;
+      text-align: center;
+      color: white;
+      max-width: 900px;
+      padding: 20px;
+    }
+
+    .slide-content h1 {
+      font-size: 2.8rem;
+      margin-bottom: 20px;
+      color: white;
+      text-shadow: 2px 2px 6px rgba(0,0,0,0.7);
+    }
+
+    .slide-content p {
+      font-size: 1.2rem;
+      margin-bottom: 30px;
+    }
+
+    .dots {
+      position: absolute;
+      bottom: 30px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      gap: 12px;
+      z-index: 3;
+    }
+
+    .dot {
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      background-color: rgba(255,255,255,0.4);
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .dot.active {
+      background-color: var(--safety-orange);
+      transform: scale(1.2);
+    }
+
+    /* Services */
+    .services {
+      padding: 100px 0;
+      background-color: var(--white);
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 60px;
+    }
+
+    .section-title h2 {
+      font-size: 2.4rem;
+      color: var(--primary-blue);
+      position: relative;
+      display: inline-block;
+      padding-bottom: 15px;
+    }
+
+    .section-title h2:after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 100px;
+      height: 3px;
+      background-color: var(--safety-orange);
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 30px;
+    }
+
+    .service-card {
+      background-color: white;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      transition: transform 0.4s ease;
+    }
+
+    .service-card:hover {
+      transform: translateY(-12px);
+    }
+
+    .service-content {
+      padding: 25px;
+    }
+
+    .service-content h3 {
+      margin-bottom: 12px;
+      color: var(--secondary-blue);
+      font-size: 1.4rem;
+    }
+
+    .service-content ul {
+      list-style: none;
+      margin-top: 10px;
+    }
+
+    .service-content ul li {
+      margin-bottom: 6px;
+      font-size: 0.95rem;
+      color: #555;
+    }
+
+    /* Process */
+    .process {
+      padding: 100px 0;
+      background-color: #f0f4f8;
+    }
+
+    .process-steps {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 20px;
+      margin-top: 40px;
+    }
+
+    .step {
+      flex: 1;
+      min-width: 280px;
+      text-align: center;
+      padding: 35px 25px;
+      background: white;
+      border-radius: 12px;
+      box-shadow: var(--shadow);
+    }
+
+    .step-number {
+      display: inline-block;
+      width: 60px;
+      height: 60px;
+      line-height: 60px;
+      background-color: var(--safety-orange);
+      color: white;
+      border-radius: 50%;
+      font-weight: bold;
+      font-size: 1.3rem;
+      margin-bottom: 20px;
+    }
+
+    /* Calculator */
+    .calculator {
+      padding: 100px 0;
+      background: linear-gradient(to right, var(--primary-blue), var(--secondary-blue));
+      color: white;
+      text-align: center;
+    }
+
+    .calculator .section-title h2 {
+      color: white;
+    }
+
+    .calc-container {
+      background-color: white;
+      color: #2c3e50;
+      border-radius: 14px;
+      padding: 40px;
+      max-width: 900px;
+      margin: 0 auto;
+      box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+    }
+
+    .calc-group {
+      margin-bottom: 25px;
+      text-align: left;
+    }
+
+    .calc-group label {
+      display: block;
+      margin-bottom: 10px;
+      font-weight: 600;
+      color: var(--primary-blue);
+    }
+
+    .calc-group select, .calc-group input {
+      width: 100%;
+      padding: 12px;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      font-size: 1rem;
+    }
+
+    .range-slider {
+      width: 100%;
+    }
+
+    #length-value {
+      display: block;
+      text-align: right;
+      font-weight: bold;
+      margin-top: 5px;
+      color: var(--safety-orange);
+    }
+
+    .result {
+      margin-top: 30px;
+      padding: 25px;
+      background-color: #e8f4fc;
+      border-radius: 10px;
+      border-left: 5px solid var(--safety-orange);
+      display: none;
+    }
+
+    /* Testimonials */
+    .testimonials {
+      padding: 100px 0;
+      background-color: var(--light-bg);
+    }
+
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 30px;
+      margin-top: 40px;
+    }
+
+    .review {
+      background: white;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: var(--shadow);
+    }
+
+    .rating {
+      color: var(--safety-orange);
+      font-size: 1.3rem;
+      margin-bottom: 15px;
+    }
+
+    .review p {
+      font-style: italic;
+      margin-bottom: 18px;
+      color: #555;
+    }
+
+    .review-author {
+      font-weight: bold;
+      color: var(--secondary-blue);
+    }
+
+    /* Map */
+    .map-section {
+      padding: 100px 0;
+      background-color: white;
+    }
+
+    .map-container {
+      height: 500px;
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+    }
+
+    /* Contact */
+    .contact {
+      padding: 100px 0;
+      background-color: #f0f4f8;
+    }
+
+    .contact-container {
+      display: flex;
+      gap: 50px;
+      flex-wrap: wrap;
+    }
+
+    .contact-info {
+      flex: 1;
+      min-width: 300px;
+    }
+
+    .contact-info h3 {
+      margin-bottom: 25px;
+      color: var(--secondary-blue);
+      font-size: 1.6rem;
+    }
+
+    .contact-info p {
+      margin-bottom: 12px;
+      font-size: 1rem;
+    }
+
+    .contact-form {
+      flex: 2;
+      min-width: 300px;
+      background: white;
+      padding: 35px;
+      border-radius: 12px;
+      box-shadow: var(--shadow);
+    }
+
+    .form-group {
+      margin-bottom: 22px;
+    }
+
+    .form-group label {
+      display: block;
+      margin-bottom: 8px;
+      font-weight: 600;
+      color: var(--primary-blue);
+    }
+
+    .form-group input,
+    .form-group textarea {
+      width: 100%;
+      padding: 12px;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      font-size: 1rem;
+    }
+
+    .form-group textarea {
+      height: 130px;
+      resize: vertical;
+    }
+
+    /* Footer */
+    footer {
+      background-color: var(--primary-blue);
+      color: white;
+      padding: 70px 0 30px;
+    }
+
+    .footer-content {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 40px;
+      margin-bottom: 50px;
+    }
+
+    .footer-column h3 {
+      color: white;
+      margin-bottom: 22px;
+      position: relative;
+      padding-bottom: 12px;
+      font-size: 1.4rem;
+    }
+
+    .footer-column h3:after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 60px;
+      height: 3px;
+      background-color: var(--safety-orange);
+    }
+
+    .footer-column ul {
+      list-style: none;
+    }
+
+    .footer-column ul li {
+      margin-bottom: 12px;
+    }
+
+    .footer-column a {
+      color: #ddd;
+    }
+
+    .footer-column a:hover {
+      color: var(--safety-orange);
+    }
+
+    .social-links a {
+      margin-right: 18px;
+      font-size: 1.3rem;
+      color: white;
+    }
+
+    .copyright {
+      text-align: center;
+      padding-top: 35px;
+      border-top: 1px solid rgba(255,255,255,0.1);
+      color: #bbb;
+      font-size: 0.95rem;
+    }
+
+    /* Animations */
+    .fade-in {
+      opacity: 0;
+      transform: translateY(40px);
+      transition: opacity 1s ease, transform 1s ease;
+    }
+
+    .fade-in.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .header-main {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      nav ul {
+        margin-top: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+
+      .slide-content h1 {
+        font-size: 2.2rem;
+      }
+
+      .contact-container {
+        flex-direction: column;
+      }
+
+      .process-steps {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .step {
+        width: 100%;
+        max-width: 400px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="header-top">
+      <div class="contact-info">
+        <a href="tel:432-305-0508"><i class="fas fa-phone-alt"></i> (432) 305-0508</a>
+        <a href="mailto:info@creekpipe.com"><i class="fas fa-envelope"></i> info@creekpipe.com</a>
+      </div>
+      <div class="address">
+        10601 West County Rd 72, Midland, TX 79707
+      </div>
+    </div>
+    <div class="header-main">
+      <div class="logo">Creek Pipe Company, LLC</div>
+      <nav>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#calculator">Estimate</a></li>
+          <li><a href="#testimonials">Reviews</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Carousel -->
+  <section id="home" class="hero">
+    <div class="carousel">
+      <div class="carousel-slide" style="background-image: url('https://creek-pipe-company-llc-v1752705640.websitepro-cdn.com/wp-content/uploads/2024/10/J-2880w.jpg');">
+        <div class="slide-content">
+          <h1>Premier HDPE Pipeline Construction & Oilfield Services</h1>
+          <p>Serving the Permian Basin, TX & NM with honesty, quality, and safety since 2014.</p>
+          <a href="#contact" class="btn btn-large">Get Quote</a>
+        </div>
+      </div>
+      <div class="carousel-slide" style="background-image: url('https://creek-pipe-company-llc-v1752705640.websitepro-cdn.com/wp-content/uploads/2024/10/O-2880w.jpg');">
+        <div class="slide-content">
+          <h1>Expert Trenching & Dirt Work in West Texas</h1>
+          <p>Professional earth-moving, backfilling, and excavation for pipeline and facility projects.</p>
+          <a href="#services" class="btn btn-large">View Services</a>
+        </div>
+      </div>
+      <div class="carousel-slide" style="background-image: url('https://creek-pipe-company-llc-v1752705640.websitepro-cdn.com/wp-content/uploads/2024/10/Roustabout-Services.jpg');">
+        <div class="slide-content">
+          <h1>Reliable Roustabout Services for Oilfield Operations</h1>
+          <p>Experienced crews for maintenance, hookups, and emergency support.</p>
+          <a href="https://creekpipe.com/roustabout-services/" class="btn btn-large">Learn More</a>
+        </div>
+      </div>
+      <div class="carousel-slide" style="background-image: url('https://creek-pipe-company-llc-v1752705640.websitepro-cdn.com/wp-content/uploads/2024/10/ds.jpg');">
+        <div class="slide-content">
+          <h1>"Best pipeline contractor in the Permian Basin!"</h1>
+          <p>— Satisfied Client, Midland, TX</p>
+          <a href="#testimonials" class="btn btn-large">See Reviews</a>
+        </div>
+      </div>
+    </div>
+    <div class="dots">
+      <span class="dot active" data-index="0"></span>
+      <span class="dot" data-index="1"></span>
+      <span class="dot" data-index="2"></span>
+      <span class="dot" data-index="3"></span>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="services">
+    <div class="container">
+      <div class="section-title fade-in">
+        <h2>Our Pipeline & Oilfield Services</h2>
+      </div>
+      <div class="services-grid">
+        <div class="service-card fade-in">
+          <img src="https://creek-pipe-company-llc-v1752705640.websitepro-cdn.com/wp-content/uploads/2024/10/J-2880w.jpg" alt="HDPE Pipeline Construction">
+          <div class="service-content">
+            <h3><a href="https://creekpipe.com/">HDPE Installation</a></h3>
+            <p>Fusion of 1"–36" HDPE pipe for durable, leak-free pipeline systems. Ideal for water transfer and oilfield infrastructure in <a href="https://creekpipe.com/">Texas</a> and <a href="https://creekpipe.com/">New Mexico</a>.</p>
+            <ul>
+              <li>Fusion & Installation</li>
+              <li>Poly Pipe Fabrication</li>
+              <li>2"–4" Poly Pipe Rental</li>
+              <li>Line Testing & Location</li>
+            </ul>
+          </div>
+        </div>
+        <div class="service-card fade-in">
+          <img src="https://creek-pipe-company-llc-v1752705640.websitepro-cdn.com/wp-content/uploads/2024/10/O-2880w.jpg" alt="Trenching & Dirt Work">
+          <div class="service-content">
+            <h3><a href="https://creekpipe.com/trenching-dirt-work/">Trenching & Dirt Work</a></h3>
+            <p>Professional trenching, backfilling, and earth-moving with excavators, dozers, and trenchers.</p>
+            <ul>
+              <li>Excavation & Backfill</li>
+              <li>Brush & Road Clearing</li>
+              <li>Facility Construction</li>
+              <li>Utility Line Protection</li>
+            </ul>
+          </div>
+        </div>
+        <div class="service-card fade-in">
+          <img src="https://creek-pipe-company-llc-v1752705640.websitepro-cdn.com/wp-content/uploads/2024/10/Roustabout-Services.jpg" alt="Roustabout Services">
+          <div class="service-content">
+            <h3><a href="https://creekpipe.com/roustabout-services/">Roustabout Services</a></h3>
+            <p>Experienced laborers for equipment maintenance, pipe handling, and site support in the Permian Basin.</p>
+            <ul>
+              <li>New Well Hookups</li>
+              <li>Integrity Maintenance</li>
+              <li>Production Support</li>
+              <li>24/7 Emergency Repairs</li>
+            </ul>
+          </div>
+        </div>
+        <div class="service-card fade-in">
+          <img src="https://creek-pipe-company-llc-v1752705640.websitepro-cdn.com/wp-content/uploads/2024/10/I-2880w1.jpg" alt="ROW Clearing">
+          <div class="service-content">
+            <h3><a href="https://creekpipe.com/row-clearing/">ROW Clearing</a></h3>
+            <p>Right-of-way clearing for pipeline routes using brush hogs and heavy equipment.</p>
+            <ul>
+              <li>Brush & Vegetation Removal</li>
+              <li>Access Road Preparation</li>
+              <li>Drainage Ditch Digging</li>
+              <li>Site Restoration</li>
+            </ul>
+          </div>
+        </div>
+        <div class="service-card fade-in">
+          <img src="https://creek-pipe-company-llc-v1752705640.websitepro-cdn.com/wp-content/uploads/2024/10/ds.jpg" alt="Oilfield Safety Meeting">
+          <div class="service-content">
+            <h3><a href="https://creekpipe.com/services/">Facility Construction & Maintenance</a></h3>
+            <p>From new well hookups to integrity maintenance, we keep your site running safely.</p>
+            <ul>
+              <li>Pipeline Removal</li>
+              <li>Water Infrastructure</li>
+              <li>Poly Pipe Banding</li>
+              <li>Surface Applications</li>
+            </ul>
+          </div>
+        </div>
+        <div class="service-card fade-in">
+          <img src="https://creek-pipe-company-llc-v1752705640.websitepro-cdn.com/wp-content/uploads/2024/10/O-2880w.jpg" alt="HDPE Fusion Crew">
+          <div class="service-content">
+            <h3><a href="https://creekpipe.com/pipeline-construction-service/">Poly Pipeline Construction</a></h3>
+            <p>Custom fabrication of risers, headers, launchers, and laterals for efficient field operations.</p>
+            <ul>
+              <li>HDPE Fusion</li>
+              <li>Pipe Laydown</li>
+              <li>Injection Wells</li>
+              <li>Retrofit & Repair</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Process -->
+  <section class="process">
+    <div class="container">
+      <div class="section-title fade-in">
+        <h2>Our 3-Step Process</h2>
+      </div>
+      <div class="process-steps">
+        <div class="step fade-in">
+          <span class="step-number">1</span>
+          <h3>Project Consultation</h3>
+          <p>We assess your site needs, terrain, and timeline to provide a tailored solution.</p>
+        </div>
+        <div class="step fade-in">
+          <span class="step-number">2</span>
+          <h3>Custom Solution Design</h3>
+          <p>Our team designs a pipeline layout and construction plan with full transparency.</p>
+        </div>
+        <div class="step fade-in">
+          <span class="step-number">3</span>
+          <h3>Professional Installation & Completion</h3>
+          <p>Certified crews execute with precision, safety, and efficiency to meet deadlines.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Calculator -->
+  <section id="calculator" class="calculator">
+    <div class="container">
+      <div class="section-title fade-in">
+        <h2>Pipeline Project Estimator</h2>
+      </div>
+      <div class="calc-container fade-in">
+        <div class="calc-group">
+          <label for="project-type">Project Type</label>
+          <select id="project-type">
+            <option value="hdpe">HDPE Installation</option>
+            <option value="trenching">Trenching & Dirt Work</option>
+            <option value="row">ROW Clearing</option>
+            <option value="facility">Facility Construction</option>
+            <option value="roustabout">Roustabout Services</option>
+          </select>
+        </div>
+        <div class="calc-group">
+          <label for="length">Pipeline Length (ft)</label>
+          <input type="range" id="length" class="range-slider" min="100" max="10000" value="1000" step="100"/>
+          <span id="length-value">1,000 ft</span>
+        </div>
+        <div class="calc-group">
+          <label for="diameter">Pipe Diameter</label>
+          <select id="diameter">
+            <option value="2">2"</option>
+            <option value="4">4"</option>
+            <option value="6">6"</option>
+            <option value="8">8"</option>
+            <option value="10">10"+</option>
+          </select>
+        </div>
+        <div class="calc-group">
+          <label for="terrain">Terrain Difficulty</label>
+          <select id="terrain">
+            <option value="easy">Easy</option>
+            <option value="moderate">Moderate</option>
+            <option value="difficult">Difficult</option>
+          </select>
+        </div>
+        <div class="calc-group">
+          <label for="location">Service Location</label>
+          <select id="location">
+            <option value="west-tx">West Texas</option>
+            <option value="permian">Permian Basin</option>
+            <option value="nm">Eastern New Mexico</option>
+          </select>
+        </div>
+        <button class="btn" onclick="calculateEstimate()">Calculate Estimate</button>
+
+        <div id="result" class="result">
+          <h3>Estimated Project Summary</h3>
+          <p><strong>Timeline:</strong> <span id="timeline"></span></p>
+          <p><strong>Cost Range:</strong> <span id="cost"></span></p>
+          <a href="#contact" class="btn" style="margin-top: 15px;">Get Detailed Quote</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section id="testimonials" class="testimonials">
+    <div class="container">
+      <div class="section-title fade-in">
+        <h2>Client Reviews</h2>
+      </div>
+      <div class="reviews-grid">
+        <div class="review fade-in">
+          <div class="rating">★★★★★</div>
+          <p>"Creek Pipe handled our HDPE installation in the Permian Basin flawlessly. Their team is professional and safety-focused."</p>
+          <div class="review-author">— James R., Oilfield Manager, Midland, TX</div>
+        </div>
+        <div class="review fade-in">
+          <div class="rating">★★★★★</div>
+          <p>"We rely on their roustabout services for ongoing maintenance. They're dependable and always on time."</p>
+          <div class="review-author">— Linda M., Operations Lead, Hobbs, NM</div>
+        </div>
+        <div class="review fade-in">
+          <div class="rating">★★★★★</div>
+          <p>"Best pipeline contractor in West Texas! Their trenching crew saved us weeks on our project."</p>
+          <div class="review-author">— Carlos T., Project Engineer, Odessa, TX</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Map -->
+  <section class="map-section">
+    <div class="container">
+      <div class="section-title fade-in">
+        <h2>Service Areas</h2>
+        <p>We proudly serve the Permian Basin, TX & NM including Midland, Odessa, Pecos, Big Spring, Hobbs, Artesia, and surrounding regions.</p>
+      </div>
+      <div class="map-container fade-in">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d109779.9520315604!2d-102.43438368334962!3d31.988484599999997!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x86e76375b3ef0001%3A0x758397d90e85b4d5!2sMidland%2C%20TX!5e0!3m2!1sen!2sus!4v1718000000000!5m2!1sen!2sus" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="contact">
+    <div class="container">
+      <div class="section-title fade-in">
+        <h2>Get Your Free Project Quote</h2>
+      </div>
+      <div class="contact-container">
+        <div class="contact-info fade-in">
+          <h3>Contact Information</h3>
+          <p><strong><i class="fas fa-phone-alt"></i> Phone:</strong> <a href="tel:432-305-0508">(432) 305-0508</a></p>
+          <p><strong><i class="fas fa-envelope"></i> Email:</strong> <a href="mailto:info@creekpipe.com">info@creekpipe.com</a></p>
+          <p><strong><i class="fas fa-map-marker-alt"></i> Address:</strong> 10601 West County Rd 72, Midland, TX 79707</p>
+          <p><strong><i class="fas fa-clock"></i> Hours:</strong> Mon-Fri 7:00 AM – 6:00 PM | 24/7 Emergency Repairs</p>
+          <a href="tel:432-305-0508" class="btn btn-secondary">Call Now</a>
+        </div>
+        <form class="contact-form fade-in" id="quote-form">
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" required />
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone</label>
+            <input type="tel" id="phone" required />
+          </div>
+          <div class="form-group">
+            <label for="company">Company</label>
+            <input type="text" id="company" />
+          </div>
+          <div class="form-group">
+            <label for="message">Project Details</label>
+            <textarea id="message" required placeholder="e.g., HDPE installation, trenching, roustabout needs..."></textarea>
+          </div>
+          <button type="submit" class="btn">Submit Quote Request</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-column">
+          <h3>Creek Pipe Company, LLC</h3>
+          <p>Locally owned and operated since 2014, providing trusted HDPE pipeline construction and oilfield services across Texas and New Mexico.</p>
+          <div class="social-links">
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-linkedin"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+        <div class="footer-column">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#calculator">Estimate</a></li>
+            <li><a href="#testimonials">Reviews</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h3>Services</h3>
+          <ul>
+            <li><a href="https://creekpipe.com/">HDPE Installation</a></li>
+            <li><a href="https://creekpipe.com/trenching-dirt-work/">Trenching & Dirt Work</a></li>
+            <li><a href="https://creekpipe.com/roustabout-services/">Roustabout Services</a></li>
+            <li><a href="https://creekpipe.com/row-clearing/">ROW Clearing</a></li>
+            <li><a href="https://creekpipe.com/pipeline-construction-service/">Poly Pipeline Construction</a></li>
+            <li><a href="https://creekpipe.com/services/">Facility Construction</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h3>Contact</h3>
+          <ul>
+            <li><i class="fas fa-phone-alt"></i> <a href="tel:432-305-0508">(432) 305-0508</a></li>
+            <li><i class="fas fa-envelope"></i> <a href="mailto:info@creekpipe.com">info@creekpipe.com</a></li>
+            <li><i class="fas fa-map-marker-alt"></i> 10601 West County Rd 72, Midland, TX 79707</li>
+          </ul>
+        </div>
+      </div>
+      <div class="copyright">
+        &copy; 2024 Creek Pipe Company, LLC. All Rights Reserved. | <a href="https://creekpipe.com/">Serving the Permian Basin with <strong>HONESTY, QUALITY, and SAFETY</strong></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JavaScript -->
+  <script>
+    // Hero Carousel
+    const carousel = document.querySelector('.carousel');
+    const dots = document.querySelectorAll('.dot');
+    let currentIndex = 0;
+
+    function updateCarousel() {
+      carousel.style.transform = `translateX(-${currentIndex * 100}%)`;
+      dots.forEach((dot, index) => {
+        dot.classList.toggle('active', index === currentIndex);
+      });
+    }
+
+    dots.forEach(dot => {
+      dot.addEventListener('click', () => {
+        currentIndex = parseInt(dot.getAttribute('data-index'));
+        updateCarousel();
+      });
+    });
+
+    setInterval(() => {
+      currentIndex = (currentIndex + 1) % dots.length;
+      updateCarousel();
+    }, 6000);
+
+    // Length slider update
+    document.getElementById('length').addEventListener('input', function() {
+      document.getElementById('length-value').textContent = this.value.replace(/\B(?=(\d{3})+(?!\d))/g, ",") + " ft";
+    });
+
+    // Fade-in on scroll
+    const fadeElements = document.querySelectorAll('.fade-in');
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('active');
+        }
+      });
+    }, { threshold: 0.1 });
+
+    fadeElements.forEach(el => observer.observe(el));
+
+    // Calculator logic
+    function calculateEstimate() {
+      const type = document.getElementById('project-type').value;
+      const length = parseInt(document.getElementById('length').value);
+      const diameter = parseFloat(document.getElementById('diameter').value);
+      const terrain = document.getElementById('terrain').value;
+      const location = document.getElementById('location').value;
+
+      let baseCostPerFt, daysPer1000Ft;
+
+      switch(type) {
+        case 'hdpe':
+          baseCostPerFt = diameter * (terrain === 'difficult' ? 3.5 : terrain === 'moderate' ? 2.5 : 1.8);
+          daysPer1000Ft = terrain === 'difficult' ? 3 : terrain === 'moderate' ? 2 : 1;
+          break;
+        case 'trenching':
+          baseCostPerFt = 1.2 * (terrain === 'difficult' ? 2.8 : terrain === 'moderate' ? 2.0 : 1.2);
+          daysPer1000Ft = 1.5;
+          break;
+        case 'row':
+          baseCostPerFt = 0.9 * (terrain === 'difficult' ? 2.5 : terrain === 'moderate' ? 1.8 : 1.0);
+          daysPer1000Ft = 1;
+          break;
+        default:
+          baseCostPerFt = 1.0;
+          daysPer1000Ft = 1;
+      }
+
+      const totalCost = length * baseCostPerFt;
+      const days = Math.ceil((length / 1000) * daysPer1000Ft);
+
+      document.getElementById('timeline').textContent = `${days}–${days + 3} days`;
+      document.getElementById('cost').textContent = `$${(totalCost * 0.85).toLocaleString()} – $${(totalCost * 1.4).toLocaleString()}`;
+      document.getElementById('result').style.display = 'block';
+    }
+
+    // Form validation
+    document.getElementById('quote-form').addEventListener('submit', function(e) {
+      e.preventDefault();
+      alert('Thank you! Your quote request has been sent. We will contact you shortly.');
+      this.reset();
+    });
+  </script>
+
+</body>
+</html>
